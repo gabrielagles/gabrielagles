@@ -88,3 +88,7 @@ Instalação, configuração e manutenção de computadores, impressoras e perif
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=gabrielagles&hide_border=true&background=0131CD&ring=B9FC01&fire=B9FC01&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=B9FC01&sideLabels=FFFFFF&dates=C7D3FF&stroke=B9FC01" alt="Sequência de contribuições" />
 </p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/0131CD/gabrielagles" alt="Gráfico de contribuições de gabrielagles no GitHub" />
+</p>
